@@ -1,0 +1,1 @@
+This section will keep "daily" logs of the feature development of Dought, including reasoning and decision making along the way.
